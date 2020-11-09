@@ -1,17 +1,4 @@
-Welcome to the TruckHazardDetection wiki!
-
-# Overview
-
-This is the product documentation for Truck Hazard Detection System created by XIV Consulting. It is a modular system which provides additional safety features for older trucks.
-
-The code for the project resides at [TruckHazardDetection](https://github.com/brokenax3/TruckHazardDetection). Bug reports and suggestions are welcome.
-
-# Features
-- Auto-start
-- Loading and Saving Configuration on Boot
-- Automatic Camera Switching
-- Distance Detection
-- Easy Configuration with User Interface
+Welcome to the TruckHazardDetection wiki! This is the product documentation for Truck Hazard Detection System created by XIV Consulting.
 
 # Quick Start
 1. Input desired Camera Stream URL according to the instructions provided in the Settings Tab.
